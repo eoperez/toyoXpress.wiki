@@ -1,10 +1,12 @@
 # User Stories
-> 1. As store manager I should be able to manage my inventory, apply prices based, generate barcode labels, and locate any item in the store using a shelf label.
+> 1. As an owner I should be able to configure my store branding, add new users, associate roles and review all available reports.
+
+> 2. As store manager I should be able to manage my inventory, apply prices based, generate barcode labels, and locate any item in the store using a shelf label.
 
 > 2. As store employee I should be able to find an item to an order and complete a sell operation.
 
 # High level requirements
-1. System must authenticate users and authorized based on: a) store manager b) store employee.
+1. System must authenticate users and authorized based on: a) store manager b) store employee. Users could have more than one role.
 2. System should have a setting page to configure as minimum: languages and store branding.
 3. Store manager must be able to add "categories" to classify inventory items. Categories must have a name and visible id.
 4. Store manager must be able to manage inventory items. Items must have:
@@ -14,9 +16,9 @@
 > * Category (from categories)
 > * Cost (currency)
 > * Price table: a) Discount % (number), B) Suggested price (currency) C) Margin (number) 
-5. Store manager should be able to import items using a tab delimited flat file like:
-
-`NUMBER   NAME   DESC   CAT   COST`
+5. Store manager should be able to import items using a tab delimited flat file like: `NUMBER   NAME   DESC   CAT   COST`
+6. Store manager should be able list all items and search by number, name or category
+7. Store manager should be able to generate barcode label for selected item.
 
 
 # Use Cases
