@@ -5,16 +5,16 @@
 
 # High level requirements
 1. System must authenticate users and authorized based on: a) store manager b) store employee.
-1. System should have a setting page to configure as minimum: languages and store branding.
-1. Store manager must be able to add "categories" to classify inventory items. Categories must have a name and visible id.
-1. Store manager must be able to manage inventory items. Items must have:
+2. System should have a setting page to configure as minimum: languages and store branding.
+3. Store manager must be able to add "categories" to classify inventory items. Categories must have a name and visible id.
+4. Store manager must be able to manage inventory items. Items must have:
 > * Number (Unique/indexed)
 > * Name (text)
 > * Description (long text)
 > * Category (from categories)
 > * Cost (currency)
 > * Price table: a) Discount % (number), B) Suggested price (currency) C) Margin (number) 
-1. Store manager should be able to import items using a tab delimited flat file like:
+5. Store manager should be able to import items using a tab delimited flat file like:
 
 `NUMBER   NAME   DESC   CAT   COST`
 
