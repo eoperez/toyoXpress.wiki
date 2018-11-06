@@ -6,7 +6,7 @@
 > 2. As store employee I should be able to find an item to an order and complete a sell operation.
 
 # High level requirements
-1. System must authenticate users and authorized based on: a) store manager b) store employee. Users could have more than one role.
+1. System must authenticate users and authorized based on: A) owner B) store manager C) store employee. Users could have more than one role.
 2. System should have a setting page to configure as minimum: languages and store branding.
 3. Store manager must be able to add "categories" to classify inventory items. Categories must have a name and visible id.
 4. Store manager must be able to manage inventory items. Items must have:
@@ -15,7 +15,7 @@
 > * Description (long text)
 > * Category (from categories)
 > * Cost (currency)
-> * Price table: a) Discount % (number), B) Suggested price (currency) C) Margin (number) 
+> * Price table: A) Discount % (number), B) Suggested price (currency) C) Margin (number) 
 5. Store manager should be able to import items using a tab delimited flat file like: 
 
    `NUMBER   NAME   DESC   CAT   COST`
