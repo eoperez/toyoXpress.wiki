@@ -3,6 +3,11 @@
 
 > 2. As store employee I should be able to find an item to an order and complete a sell operation.
 
+# High level requirements
+1. System should authenticate users and authorized based on: a) manager roles b) store employee
+1. Store manager should be able to:
+1.
+
 # Use Cases
 
 ## Store manager
@@ -20,4 +25,3 @@ Working with inventory items:
 * 2.4 Edit an item in inventory
 * 2.5 Delete one or more items in inventory
 * 2.6 Find items in inventory
-
