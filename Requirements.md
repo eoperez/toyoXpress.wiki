@@ -4,3 +4,6 @@
 > 2. As store employee I should be able to find an item to an order and complete a sell operation.
 
 # Use Cases
+
+## Store manager
+
