@@ -13,11 +13,7 @@
 * Description (long text)
 * Category (from categories)
 * Cost (currency)
-* Price table:
-** Discount % (number)
-** Suggested price (currency)
-** Margin (number) 
-
+* Price table: a) Discount % (number), B) Suggested price (currency) C) Margin (number) 
 
 # Use Cases
 
