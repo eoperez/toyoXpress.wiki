@@ -3,25 +3,30 @@
 
 > 2. As store manager I should be able to manage my inventory, apply prices based, generate barcode labels, and locate any item in the store using a shelf label.
 
-> 3. As store employee I should be able to find an item to an order and complete a sell operation.
+> 3. As store employee I should be able to find an item to an order and complete a sales operation, including store closing.
 
 # High level requirements
 1. System must authenticate users and authorized based on: A) owner B) store manager C) store employee. Users could have more than one role.
 2. System should have a settings page to configure as minimum: languages and store branding.
-3. Store manager must be able to add "categories" to classify inventory items. Categories must have a name and visible id.
+3. Store manager must be able to manage "categories" to classify inventory items. Categories must have a name and visible id.
+4. Store manager must be able to manage 
 4. Store manager must be able to manage inventory items. Items must have:
-> * Number (Unique/indexed)
-> * Name (text)
+> * Number (Unique/indexed - Required)
+> * Name (text - Required)
 > * Description (long text)
 > * Category (from categories)
-> * Cost (currency)
-> * Price table: A) Discount % (number), B) Suggested price (currency) C) Margin (number) 
+> * Cost (currency - Required)
+> * Price table: A) Discount % (number), B) Suggested price (currency) C) Margin (number) D) Default Price? (boolean) - only one price line can be selected as default.
+> * Tax Table: 
 5. Store manager should be able to import items using a tab delimited flat file like: 
 
    `NUMBER   NAME   DESC   CAT   COST`
 
 6. Store manager should be able list all items and search by number, name or category.
 7. Store manager should be able to generate barcode label for selected item.
+8. Store employee should be able to scan or find an item using a number or name - if item has no price table it should not appear in search results
+9. Store employee should be able to select price from price list if item's price table has more than one price listed.
+> * if user is also the owner, he/she should be able to edit the price for that sales instance but price can't be lower to cost at any given point.
 
 
 # Use Cases
