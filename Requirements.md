@@ -16,8 +16,11 @@
 > * Category (from categories)
 > * Cost (currency)
 > * Price table: a) Discount % (number), B) Suggested price (currency) C) Margin (number) 
-5. Store manager should be able to import items using a tab delimited flat file like: `NUMBER   NAME   DESC   CAT   COST`
-6. Store manager should be able list all items and search by number, name or category
+5. Store manager should be able to import items using a tab delimited flat file like: 
+
+   `NUMBER   NAME   DESC   CAT   COST`
+
+6. Store manager should be able list all items and search by number, name or category.
 7. Store manager should be able to generate barcode label for selected item.
 
 
