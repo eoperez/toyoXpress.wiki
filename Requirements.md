@@ -6,11 +6,11 @@
 # Use Cases
 
 ## Store manager
-1.1 View all items categories
-1.2 Add a category
-1.3 Edit a category
-1.4 Delete one or more categories
-1.5 Find categories 
+1. 1.1 View all items categories
+1. 1.2 Add a category
+1. 1.3 Edit a category
+1. 1.4 Delete one or more categories
+1. 1.5 Find categories 
 
 2.1 View all items in inventory
 2.2 Import items to inventory 
