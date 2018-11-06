@@ -5,7 +5,7 @@
 
 # High level requirements
 1. System should authenticate users and authorized based on: a) manager roles b) store employee
-1. Store manager should be able to:
+1. Store manager should be able add "categories" to classify inventory. 
 1.
 
 # Use Cases
