@@ -16,11 +16,7 @@
 > * Price table: a) Discount % (number), B) Suggested price (currency) C) Margin (number) 
 1. Store manager should be able to import items using a tab delimited flat file like:
 
-`
-NUMBER   NAME   DESC   CAT   COST
-
-A000122-22   Oil cap Oil cap for Tundra 2007   Engine Parts   10.00
-`
+`NUMBER   NAME   DESC   CAT   COST`
 
 
 # Use Cases
