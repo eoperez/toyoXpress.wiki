@@ -7,7 +7,7 @@
 
 # High level requirements
 1. System must authenticate users and authorized based on: A) owner B) store manager C) store employee. Users could have more than one role.
-2. System should have a setting page to configure as minimum: languages and store branding.
+2. System should have a settings page to configure as minimum: languages and store branding.
 3. Store manager must be able to add "categories" to classify inventory items. Categories must have a name and visible id.
 4. Store manager must be able to manage inventory items. Items must have:
 > * Number (Unique/indexed)
@@ -28,7 +28,8 @@
 
 ## Owner
 * 0.1 Add User
-* 0.2 Edit System Settings
+* 0.2 Apply permissions 
+* 0.3 Edit System Settings
 
 ## Store manager
 Working with Items categories:
