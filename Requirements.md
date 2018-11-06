@@ -8,7 +8,7 @@
 1. System should have a setting page to configure as minimum: languages and store branding.
 1. Store manager must be able to add "categories" to classify inventory items. Categories must have a name and visible id.
 1. Store manager must be able to manage inventory items. Items must have:
-* Number (Unique/indexed)
+> * Number (Unique/indexed)
 * Name (text)
 * Description (long text)
 * Category (from categories)
