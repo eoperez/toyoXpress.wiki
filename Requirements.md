@@ -26,6 +26,10 @@
 
 # Use Cases
 
+## Owner
+* 0.1 Add User
+* 0.2 Edit System Settings
+
 ## Store manager
 Working with Items categories:
 * 1.1 View all items categories
