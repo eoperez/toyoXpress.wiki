@@ -6,7 +6,7 @@
 # Use Cases
 
 ## Store manager
-1 .1 View all items categories
+1. 1 View all items categories
 1 .2 Add a category
 1 .3 Edit a category
 1 .4 Delete one or more categories
