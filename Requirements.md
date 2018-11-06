@@ -4,7 +4,7 @@
 > 2. As store employee I should be able to find an item to an order and complete a sell operation.
 
 # High level requirements
-1. System must authenticate users and authorized based on: a) manager roles b) store employee.
+1. System must authenticate users and authorized based on: a) store manager b) store employee.
 1. System should have a setting page to configure as minimum: languages and store branding.
 1. Store manager must be able to add "categories" to classify inventory items. Categories must have a name and visible id.
 1. Store manager must be able to manage inventory items. Items must have:
