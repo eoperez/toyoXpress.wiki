@@ -6,11 +6,17 @@
 # Use Cases
 
 ## Store manager
-1. View all items in inventory
-2. Import items to inventory 
-3. Add an item to inventory
-4. Edit an item in inventory
-5. Delete one or more items in inventory
+1.1 View all items categories
+1.2 Add a category
+1.3 Edit a category
+1.4 Delete one or more categories
+1.5 Find categories 
 
+2.1 View all items in inventory
+2.2 Import items to inventory 
+2.3 Add an item to inventory
+2.4 Edit an item in inventory
+2.5 Delete one or more items in inventory
+2.6 Find items in inventory
 
 
