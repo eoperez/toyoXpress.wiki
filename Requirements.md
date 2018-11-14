@@ -53,6 +53,7 @@ All Users must be authenticated before seen any DMS option:
 
 Will have all menu options within management tab from there he/she will have access to User:
 * 0.1 **Add User**
+
 _Precondition:_ User is already logged with Owner permissions
 
 1. Owner clicks Users form management menu.
@@ -62,12 +63,14 @@ _Precondition:_ User is already logged with Owner permissions
 1. Owner clicks save
 
 * 0.2 **Apply permissions**
+
 _Precondition:_ User is logged and completed 1-3 from Add User workflow.
 
 1. From edit or add user screen, owners select one or more defined roles.
 1. Owner clicks save
 
 * 0.3 **Edit System Settings**
+
 _Precondition:_ User is already logged with Owner permissions
 
 1. Owner clicks System Settings form management menu.
