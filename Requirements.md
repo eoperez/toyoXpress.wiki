@@ -34,7 +34,9 @@
 
 
 # Use Cases
-
+## Any System User
+All Users must be authenticated before seen any DMS option:
+![Login](https://github.com/eoperez/toyoExpress/blob/documentation-wireframes/docs/LogIn.png)
 ## Owner
 * 0.1 Add User
 * 0.2 Apply permissions 
