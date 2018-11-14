@@ -1,4 +1,4 @@
-# Welcome to the toyoExpress project.
+# Welcome to the toyoXpress project.
 
 ## Objective
 
