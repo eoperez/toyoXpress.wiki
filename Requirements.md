@@ -74,3 +74,17 @@ Working with inventory items:
 * 2.4 Edit an item in inventory
 * 2.5 Delete one or more items in inventory
 * 2.6 Find items in inventory
+
+## Store Employee
+Store employee will be able to perform sales, owners and store managers will also have access to POS module.
+
+***
+
+**Wireframe 3 - Point Of Sales**
+![POS](https://github.com/eoperez/toyoExpress/blob/documentation-wireframes/docs/HomePOS.png)
+***
+
+* 3.1 Find/Add items to sale
+* 3.2 Update Item Sales Price
+* 3.3 Add items to sale
+* 3.4 Payment
