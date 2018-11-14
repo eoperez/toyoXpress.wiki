@@ -45,18 +45,20 @@ All Users must be authenticated before seen any DMS option:
 ***
 
 ## Owner
-* 0.1 Add User
-* 0.2 Apply permissions 
-* 0.3 Edit System Settings
-
-## Store manager
-Store Manager will have access to the management from there he/she will have access to different management capabilities:
-
 ***
 
 **Wireframe 2 - Management Menu**
-
+![Management Menu](https://github.com/eoperez/toyoExpress/blob/documentation-wireframes/docs/ManagementMenu.png)
 ***
+
+Will have all menu options within management tab from there he/she will have access to User:
+* 0.1 Add User
+* 0.2 Apply permissions 
+* 0.3 Edit System Settings
+(see wireframe 2)
+
+## Store manager
+Store Manager will have access to the management from there he/she will have access to different management capabilities:
 
 Working with Items categories:
 * 1.1 View all items categories
