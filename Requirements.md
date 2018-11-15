@@ -40,7 +40,7 @@ All Users must be authenticated before seen any DMS option:
 ***
 
 **Wireframe 1 - Login / Welcome Page**
-![Login](https://github.com/eoperez/toyoExpress/blob/documentation-wireframes/docs/LogIn.png)
+![Login](https://github.com/eoperez/toyoXpress/blob/develop/docs/LogIn.png)
 
 ***
 
@@ -48,7 +48,7 @@ All Users must be authenticated before seen any DMS option:
 ***
 
 **Wireframe 2 - Management Menu**
-![Management Menu](https://github.com/eoperez/toyoExpress/blob/documentation-wireframes/docs/ManagementMenu.png)
+![Management Menu](https://github.com/eoperez/toyoExpress/blob/develop/docs/ManagementMenu.png)
 ***
 
 Will have all menu options within management tab from there he/she will have access to User:
@@ -104,7 +104,7 @@ Store employee will be able to perform sales, owners and store managers will als
 ***
 
 **Wireframe 3 - Point Of Sales**
-![POS](https://github.com/eoperez/toyoExpress/blob/documentation-wireframes/docs/HomePOS.png)
+![POS](https://github.com/eoperez/toyoExpress/blob/develop/docs/HomePOS.png)
 ***
 
 * 3.1 Find/Add items to sale
